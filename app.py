@@ -46,7 +46,7 @@ try:
         separator = "\t" if uploaded_file.name.lower().endswith(".tsv") else ","
         raw_df = pd.read_csv(uploaded_file, sep=separator)
     else:
-        raw_df = load_default_csv("data/European_Bank.csv")
+        raw_df = load_default_csv("European_Bank.csv")
 except FileNotFoundError:
     st.error(
         "Dataset not found. Place European_Bank.csv in the same folder as app.py "
